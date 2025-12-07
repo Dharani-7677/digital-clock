@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #0a1a34;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.clock-container {
+    background: #0b2545;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    color: #fff;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.45);
+    border: 3px solid rgba(255,255,255,0.08);
+}
+
+.time-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#time {
+    font-size: 3.8rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+-webkit-background-clip: text;
+color: transparent;
+
+color: transparent;
+
+    letter-spacing: 3px;
+    font-family: "Courier New", monospace;
+}
+
+#ampm {
+    font-size: 1.3rem;
+    background: rgba(255,255,255,0.1);
+    padding: 5px 12px;
+    border-radius: 6px;
+    color: #ffd56b;
+}
+
+.date-wrapper {
+    margin-top: 15px;
+    font-size: 1.1rem;
+    color: #b3c6dd;
+    letter-spacing: 1px;
+}
